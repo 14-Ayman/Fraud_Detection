@@ -177,5 +177,4 @@ The system is suitable for production-level deployment with minimal changes.
 
 ## 🏆 10. Author
 
-Afeef Anver
-AI/ML Developer | Python | Data Science
+Ayman Abbas Mundol
